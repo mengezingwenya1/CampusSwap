@@ -1,0 +1,254 @@
+.address-container {
+  max-width: 600px;
+  margin: 2rem auto;
+  padding: 20px;
+}
+
+.address-container h2 {
+  font-size: 28px;
+  font-weight: 700;
+  color: #0f172a;
+  margin-bottom: 24px;
+  text-align: center;
+}
+
+.error-message {
+  background-color: #fee2e2;
+  color: #dc2626;
+  padding: 12px;
+  border-radius: 6px;
+  margin-bottom: 16px;
+  border-left: 4px solid #dc2626;
+}
+
+.address-list {
+  margin-bottom: 24px;
+}
+
+.address-list h3 {
+  font-size: 18px;
+  font-weight: 600;
+  color: #0f172a;
+  margin-bottom: 12px;
+}
+
+.address-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px;
+  border: 2px solid #e2e8f0;
+  border-radius: 8px;
+  margin-bottom: 12px;
+  cursor: pointer;
+  transition: all 0.12s ease;
+}
+
+.address-card:hover {
+  border-color: #cbd5e1;
+  box-shadow: 0 4px 12px rgba(15, 23, 42, 0.08);
+}
+
+.address-card.selected {
+  border-color: #0369a1;
+  background-color: #e0f2fe;
+}
+
+.address-content {
+  flex: 1;
+}
+
+.address-content p {
+  color: #475569;
+  font-size: 14px;
+  margin: 4px 0;
+  line-height: 1.5;
+}
+
+.address-content p strong {
+  color: #0f172a;
+  font-weight: 600;
+}
+
+.edit-address-btn {
+  padding: 8px 14px;
+  background-color: #0369a1;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 12px;
+  transition: all 0.12s ease;
+  margin-left: 12px;
+}
+
+.edit-address-btn:hover {
+  background-color: #075985;
+  transform: translateY(-1px);
+}
+
+.address-form {
+  background-color: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  padding: 24px;
+  margin-bottom: 24px;
+}
+
+.address-form h3 {
+  font-size: 18px;
+  font-weight: 600;
+  color: #0f172a;
+  margin-bottom: 16px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 16px;
+}
+
+.form-group label {
+  font-weight: 600;
+  color: #0f172a;
+  margin-bottom: 6px;
+  font-size: 14px;
+}
+
+.form-group input {
+  padding: 10px;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  font-size: 14px;
+  outline: none;
+  transition: border-color 0.12s ease;
+}
+
+.form-group input:focus {
+  border-color: #0369a1;
+}
+
+.form-group select {
+  padding: 10px;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  font-size: 14px;
+  outline: none;
+  transition: border-color 0.12s ease;
+  background-color: white;
+  cursor: pointer;
+}
+
+.form-group select:focus {
+  border-color: #0369a1;
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.form-actions {
+  display: flex;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.form-actions button {
+  flex: 1;
+  padding: 10px 16px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.12s ease;
+}
+
+.form-actions button[type="submit"] {
+  background-color: #0369a1;
+  color: white;
+  box-shadow: 0 2px 8px rgba(3, 105, 161, 0.12);
+}
+
+.form-actions button[type="submit"]:hover:not(:disabled) {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(3, 105, 161, 0.16);
+}
+
+.form-actions button[type="submit"]:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.form-actions button[type="button"] {
+  background-color: #e2e8f0;
+  color: #0f172a;
+  border: 1px solid #cbd5e1;
+}
+
+.form-actions button[type="button"]:hover {
+  background-color: #cbd5e1;
+}
+
+.add-address-btn {
+  width: 100%;
+  padding: 12px;
+  background-color: #0369a1;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 16px;
+  margin-bottom: 16px;
+  box-shadow: 0 2px 8px rgba(3, 105, 161, 0.12);
+  transition: all 0.12s ease;
+}
+
+.add-address-btn:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(3, 105, 161, 0.16);
+}
+
+.proceed-payment-btn {
+  width: 100%;
+  padding: 14px;
+  background-color: #16a34a;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 700;
+  font-size: 16px;
+  box-shadow: 0 4px 12px rgba(22, 163, 74, 0.16);
+  transition: all 0.12s ease;
+}
+
+.proceed-payment-btn:hover {
+  background-color: #15803d;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(22, 163, 74, 0.2);
+}
+
+@media (max-width: 640px) {
+  .address-container {
+    padding: 12px;
+  }
+
+  .form-row {
+    grid-template-columns: 1fr;
+  }
+
+  .address-card {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .edit-address-btn {
+    margin-left: 0;
+    margin-top: 10px;
+    width: 100%;
+  }
+}

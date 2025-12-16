@@ -1,0 +1,111 @@
+/* Orders page styling */
+.orders-container {
+  max-width: 1000px;
+  margin: 2rem auto;
+  padding: 20px;
+}
+
+.orders-container h2 {
+  font-size: 24px;
+  font-weight: 700;
+  color: #0f172a;
+  margin-bottom: 24px;
+}
+
+.order-card {
+  border: 1px solid #e2e8f0;
+  padding: 16px;
+  border-radius: 8px;
+  margin-bottom: 16px;
+  background: linear-gradient(180deg, #ffffff, #f8fafc);
+  box-shadow: 0 2px 8px rgba(15,23,42,0.05);
+  transition: all 0.12s ease;
+}
+
+.order-card:hover {
+  border-color: #cbd5e1;
+  box-shadow: 0 4px 12px rgba(15,23,42,0.08);
+}
+
+.order-header {
+  font-weight: 700;
+  margin-bottom: 12px;
+  color: #0f172a;
+  font-size: 16px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+
+.download-receipt-btn {
+  background-color: #0369a1;
+  color: white;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 13px;
+  transition: all 0.2s ease;
+  white-space: nowrap;
+}
+
+.download-receipt-btn:hover {
+  background-color: #0284c7;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(3, 105, 161, 0.2);
+}
+
+.download-receipt-btn:active {
+  transform: translateY(0);
+}
+
+.order-items {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.order-item {
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+  padding: 8px;
+  border-radius: 6px;
+  background-color: #f8fafc;
+}
+
+.order-item img {
+  width: 80px;
+  height: 60px;
+  object-fit: cover;
+  border-radius: 6px;
+  border: 1px solid #e2e8f0;
+}
+
+.order-item-title {
+  font-weight: 600;
+  color: #0f172a;
+}
+
+.order-item-details {
+  color: #475569;
+  font-size: 14px;
+}
+
+.order-total {
+  margin-top: 12px;
+  font-weight: 700;
+  color: #0f172a;
+  font-size: 16px;
+}
+
+.error {
+  color: #dc2626;
+  background-color: #fee2e2;
+  padding: 12px;
+  border-radius: 6px;
+  border-left: 4px solid #dc2626;
+  margin-bottom: 16px;
+}

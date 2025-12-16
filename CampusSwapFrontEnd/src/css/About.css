@@ -1,0 +1,40 @@
+.about-container {
+  padding: 40px 20px;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.about-container h1 {
+  font-size: 32px;
+  font-weight: 700;
+  color: #0f172a;
+  margin-bottom: 16px;
+}
+
+.about-container h2 {
+  font-size: 24px;
+  font-weight: 700;
+  color: #1e293b;
+  margin-top: 24px;
+  margin-bottom: 12px;
+}
+
+.about-container p {
+  color: #475569;
+  line-height: 1.7;
+  font-size: 15px;
+  margin-bottom: 12px;
+}
+
+.team, .mission {
+  background: #f8fafc;
+  padding: 20px;
+  border-radius: 12px;
+  border-left: 4px solid #0369a1;
+  margin-top: 24px;
+}
+
+@media (max-width: 640px) {
+  .about-container { padding: 24px 16px; }
+  .about-container h1 { font-size: 24px; }
+}
